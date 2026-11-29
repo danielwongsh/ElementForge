@@ -1,0 +1,34 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameCore", "GameCore\GameCore.csproj", "{F954FB26-BB6A-4EFD-A9CF-705D0C36E4EA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameCore.Tests", "GameCore.Tests\GameCore.Tests.csproj", "{928590CF-0A3D-4CF0-A191-3B7F819583BC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameCore.Sim", "GameCore.Sim\GameCore.Sim.csproj", "{74B3FCEA-98C7-4E92-A146-ACB05B0E0FA1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F954FB26-BB6A-4EFD-A9CF-705D0C36E4EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F954FB26-BB6A-4EFD-A9CF-705D0C36E4EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F954FB26-BB6A-4EFD-A9CF-705D0C36E4EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F954FB26-BB6A-4EFD-A9CF-705D0C36E4EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{928590CF-0A3D-4CF0-A191-3B7F819583BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{928590CF-0A3D-4CF0-A191-3B7F819583BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{928590CF-0A3D-4CF0-A191-3B7F819583BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{928590CF-0A3D-4CF0-A191-3B7F819583BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74B3FCEA-98C7-4E92-A146-ACB05B0E0FA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74B3FCEA-98C7-4E92-A146-ACB05B0E0FA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74B3FCEA-98C7-4E92-A146-ACB05B0E0FA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74B3FCEA-98C7-4E92-A146-ACB05B0E0FA1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
